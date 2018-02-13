@@ -1,8 +1,8 @@
 # My menu
 * [Home][home]
 * [Technical documentation][techdocs]
-      * [User Interface][UI]
-      * [Backend Server][Server]
+* [User Interface][UI]
+* [Backend Server][Server]
 * [User manual][usermanual]
 
 
